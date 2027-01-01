@@ -17,7 +17,7 @@ window.NEW_YEAR_CONFIG = {
   places: [
     {
       id: "paris",
-      image: "assets/paris-fireworks.jpg",
+      image: "assets/2.jpg",
       place: "Paris",
       caption: "Still want to see midnight here one day.",
       anim: "reveal-iris",
