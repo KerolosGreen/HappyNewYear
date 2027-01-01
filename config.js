@@ -17,7 +17,7 @@ window.NEW_YEAR_CONFIG = {
   places: [
     {
       id: "paris",
-      image: "assets/2.jpg",
+      image: "assets/1.jpg",
       place: "Paris",
       caption: "Still want to see midnight here one day.",
       anim: "reveal-iris",
@@ -26,7 +26,7 @@ window.NEW_YEAR_CONFIG = {
     },
     {
       id: "tokyo",
-      image: "assets/tokyo-lanterns.jpg",
+      image: "assets/7.jpg",
       place: "Kyoto",
       caption: "Quiet streets, warm lanterns, late walks.",
       anim: "reveal-unfold",
@@ -35,7 +35,7 @@ window.NEW_YEAR_CONFIG = {
     },
     {
       id: "santorini",
-      image: "assets/santorini-twilight.jpg",
+      image: "assets/6.jpg",
       place: "Santorini",
       caption: "Somewhere slow by the water when summer hits.",
       anim: "reveal-curtain",
@@ -44,7 +44,7 @@ window.NEW_YEAR_CONFIG = {
     },
     {
       id: "alps",
-      image: "assets/alps-cabin.jpg",
+      image: "assets/3.jpg",
       place: "The Alps",
       caption: "Cold air outside, warm coffee inside.",
       anim: "reveal-frost",
@@ -53,7 +53,7 @@ window.NEW_YEAR_CONFIG = {
     },
     {
       id: "coast",
-      image: "assets/beach-sparklers.jpg",
+      image: "assets/5.jpg",
       place: "By the beach",
       caption: "Honestly, good company beats every place on the map.",
       anim: "reveal-swing",
