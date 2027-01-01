@@ -70,10 +70,10 @@ window.NEW_YEAR_CONFIG = {
     "All the quiet stuff you worked on finally paying off.",
   ],
 
-  letterSalutation: "Martina,",
+  letterSalutation: "Martinaaa,",
   letterParagraphs: [
-    "Thanks for being one of the good ones this past year. You genuinely make days lighter just by being around.",
-    "I hope 2027 treats you kindly — gives you good news when you need it, fun places to go, and people who show up for you the way you show up for everyone else.",
+    "Happy New Year",
+    "w ya rb t7a2a2y kol elly nfsk feh fel sana el gdeda deh w yarb 3latol westena kda w ",
     "Whenever you feel like it, just tap the NFC tag again and come back here.",
   ],
   letterClosing: "Happy New Year,",
