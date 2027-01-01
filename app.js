@@ -32,7 +32,7 @@
 
     setText("hopesTitle", CONFIG.hopesTitle);
     setText("letterDate", CONFIG.dateLabel);
-    setText("letterSalutation", CONFIG.letterSalutation);
+    setText("letterSalutation", 'Ya ' + CONFIG.letterSalutation);
     setText("letterClosing", CONFIG.letterClosing);
     setText("fromName", CONFIG.fromName);
     setText("endingName", CONFIG.friendName);
@@ -499,7 +499,7 @@
       ytPlayer.setVolume(100);
       ytUnmuted = true;
       ytPlayer.playVideo();
-    } catch {}
+    } catch { }
   }
 
   window.onYouTubeIframeAPIReady = () => {
@@ -539,7 +539,7 @@
               ytUnmuted = true;
             }
             ev.target.playVideo();
-          } catch {}
+          } catch { }
         },
         onStateChange: (ev) => {
           if (ev.data === window.YT.PlayerState.PLAYING) {
@@ -549,7 +549,7 @@
             try {
               ev.target.seekTo(0);
               ev.target.playVideo();
-            } catch {}
+            } catch { }
           }
         },
         onError: () => {
